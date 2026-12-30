@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "protbalancer",
+  "version": "${version}",
+  "name": "Protection Balancer (UNOFFICIAL)",
+  "description": "Allows to add custom formulas for armor and protection damage handlers.",
+  "authors": [
+    "ElocinDev"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Protection-Balancer-1.21.1-Fabric-Port",
+    "homepage": "https://github.com/nvb-uy/Protection-Balancer"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "elocindev.protbalancer.ProtBalancer"
+    ]
+  },
+  "mixins": [
+    "protbalancer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "java": ">=21",
+    "fabric-api": "*",
+    "necronomicon": ">=1.6.0",
+    "minecraft": "1.21.1"
+  },
+  "contributors": [
+    "JustHari01"
+  ],
+  "icon": "icon.png"
+}
